@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0627-swap-sex-of-employees](https://github.com/koushikpj/leetcode-solutions/tree/master/0627-swap-sex-of-employees) |
 | [1164-product-price-at-a-given-date](https://github.com/koushikpj/leetcode-solutions/tree/master/1164-product-price-at-a-given-date) |
 | [1321-restaurant-growth](https://github.com/koushikpj/leetcode-solutions/tree/master/1321-restaurant-growth) |
+| [1965-employees-with-missing-information](https://github.com/koushikpj/leetcode-solutions/tree/master/1965-employees-with-missing-information) |
 ## Array
 |  |
 | ------- |
