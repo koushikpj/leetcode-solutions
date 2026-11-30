@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3934-smallest-unique-subarray](https://github.com/koushikpj/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
@@ -97,4 +98,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+## String
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
