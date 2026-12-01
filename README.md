@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0607-sales-person](https://github.com/koushikpj/leetcode-solutions/tree/master/0607-sales-person) |
 | [0610-triangle-judgement](https://github.com/koushikpj/leetcode-solutions/tree/master/0610-triangle-judgement) |
 | [0627-swap-sex-of-employees](https://github.com/koushikpj/leetcode-solutions/tree/master/0627-swap-sex-of-employees) |
+| [1084-sales-analysis-iii](https://github.com/koushikpj/leetcode-solutions/tree/master/1084-sales-analysis-iii) |
 | [1164-product-price-at-a-given-date](https://github.com/koushikpj/leetcode-solutions/tree/master/1164-product-price-at-a-given-date) |
 | [1321-restaurant-growth](https://github.com/koushikpj/leetcode-solutions/tree/master/1321-restaurant-growth) |
 | [1407-top-travellers](https://github.com/koushikpj/leetcode-solutions/tree/master/1407-top-travellers) |
