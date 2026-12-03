@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0627-swap-sex-of-employees](https://github.com/koushikpj/leetcode-solutions/tree/master/0627-swap-sex-of-employees) |
 | [1084-sales-analysis-iii](https://github.com/koushikpj/leetcode-solutions/tree/master/1084-sales-analysis-iii) |
 | [1164-product-price-at-a-given-date](https://github.com/koushikpj/leetcode-solutions/tree/master/1164-product-price-at-a-given-date) |
+| [1179-reformat-department-table](https://github.com/koushikpj/leetcode-solutions/tree/master/1179-reformat-department-table) |
 | [1321-restaurant-growth](https://github.com/koushikpj/leetcode-solutions/tree/master/1321-restaurant-growth) |
 | [1407-top-travellers](https://github.com/koushikpj/leetcode-solutions/tree/master/1407-top-travellers) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/koushikpj/leetcode-solutions/tree/master/1741-find-total-time-spent-by-each-employee) |
