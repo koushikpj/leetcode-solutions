@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/koushikpj/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/koushikpj/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4024-nearest-available-drone](https://github.com/koushikpj/leetcode-solutions/tree/master/4024-nearest-available-drone) |
 ## Hash Table
 |  |
 | ------- |
@@ -157,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+## Enumeration
+|  |
+| ------- |
+| [4024-nearest-available-drone](https://github.com/koushikpj/leetcode-solutions/tree/master/4024-nearest-available-drone) |
 <!---LeetCode Topics End-->
