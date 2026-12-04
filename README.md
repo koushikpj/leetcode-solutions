@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/koushikpj/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -173,4 +174,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/koushikpj/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/koushikpj/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
