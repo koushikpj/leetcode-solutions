@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/koushikpj/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/koushikpj/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/koushikpj/leetcode-solutions/tree/master/0704-binary-search) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/koushikpj/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -181,4 +183,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/koushikpj/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/koushikpj/leetcode-solutions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
