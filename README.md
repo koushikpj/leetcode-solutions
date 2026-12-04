@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-find-total-time-spent-by-each-employee](https://github.com/koushikpj/leetcode-solutions/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1965-employees-with-missing-information](https://github.com/koushikpj/leetcode-solutions/tree/master/1965-employees-with-missing-information) |
 | [3436-find-valid-emails](https://github.com/koushikpj/leetcode-solutions/tree/master/3436-find-valid-emails) |
+| [3465-find-products-with-valid-serial-numbers](https://github.com/koushikpj/leetcode-solutions/tree/master/3465-find-products-with-valid-serial-numbers) |
 ## Array
 |  |
 | ------- |
