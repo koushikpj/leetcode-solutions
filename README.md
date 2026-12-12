@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/koushikpj/leetcode-solutions/tree/master/2798-number-of-employees-who-met-the-target) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/koushikpj/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/koushikpj/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/koushikpj/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/koushikpj/leetcode-solutions/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/koushikpj/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/koushikpj/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/koushikpj/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
