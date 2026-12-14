@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/koushikpj/leetcode-solutions/tree/master/0704-binary-search) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1773-count-items-matching-a-rule](https://github.com/koushikpj/leetcode-solutions/tree/master/1773-count-items-matching-a-rule) |
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2097-valid-arrangement-of-pairs](https://github.com/koushikpj/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/koushikpj/leetcode-solutions/tree/master/2256-minimum-average-difference) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1773-count-items-matching-a-rule](https://github.com/koushikpj/leetcode-solutions/tree/master/1773-count-items-matching-a-rule) |
 | [1844-replace-all-digits-with-characters](https://github.com/koushikpj/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/koushikpj/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
