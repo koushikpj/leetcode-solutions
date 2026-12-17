@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/koushikpj/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+| [2432-the-employee-that-worked-on-the-longest-task](https://github.com/koushikpj/leetcode-solutions/tree/master/2432-the-employee-that-worked-on-the-longest-task) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/koushikpj/leetcode-solutions/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/koushikpj/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
