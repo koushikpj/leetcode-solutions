@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1773-count-items-matching-a-rule](https://github.com/koushikpj/leetcode-solutions/tree/master/1773-count-items-matching-a-rule) |
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
+| [1929-concatenation-of-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/koushikpj/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/koushikpj/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/koushikpj/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/koushikpj/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
