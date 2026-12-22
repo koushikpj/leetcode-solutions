@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/koushikpj/leetcode-solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
+| [0451-sort-characters-by-frequency](https://github.com/koushikpj/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/koushikpj/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/koushikpj/leetcode-solutions/tree/master/0056-merge-intervals) |
+| [0451-sort-characters-by-frequency](https://github.com/koushikpj/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2578-split-with-minimum-sum](https://github.com/koushikpj/leetcode-solutions/tree/master/2578-split-with-minimum-sum) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/koushikpj/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Union-Find
 |  |
@@ -190,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0165-compare-version-numbers](https://github.com/koushikpj/leetcode-solutions/tree/master/0165-compare-version-numbers) |
 | [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
+| [0451-sort-characters-by-frequency](https://github.com/koushikpj/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1773-count-items-matching-a-rule](https://github.com/koushikpj/leetcode-solutions/tree/master/1773-count-items-matching-a-rule) |
 | [1844-replace-all-digits-with-characters](https://github.com/koushikpj/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
@@ -209,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/koushikpj/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/koushikpj/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/koushikpj/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -320,4 +325,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/koushikpj/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/koushikpj/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
