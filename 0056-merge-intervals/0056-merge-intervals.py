@@ -1,16 +1,15 @@
 class Solution:
     def merge(self, intervals):
         intervals.sort()
-        stack = list()
-        for i in range(len(intervals)):
-            if i==0:stack.append(intervals[i])
-            else:
-                temp = stack[-1]
-                val = intervals[i] 
-                if val[0]<=temp[-1]:
-                    stack.pop(-1)
-                    l1 = [min(temp[0],val[0]),max(val[-1],temp[-1])] 
-                    stack.append(l1) 
-                    continue 
-                else:stack.append(val)
+        stack = list() 
+        stack.append(intervals[0])
+        for i in range(1,len(intervals)):
+            temp = stack[-1]
+            val = intervals[i] 
+            if val[0]<=temp[-1]:
+                stack.pop(-1)
+                stack.append([min(temp[0],val[0]),max(temp[-1],val[-1])])
+                continue 
+            else:stack.append(val)
         return stack
+       
