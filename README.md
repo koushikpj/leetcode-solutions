@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/koushikpj/leetcode-solutions/tree/master/0704-binary-search) |
 | [0918-maximum-sum-circular-subarray](https://github.com/koushikpj/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/koushikpj/leetcode-solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1773-count-items-matching-a-rule](https://github.com/koushikpj/leetcode-solutions/tree/master/1773-count-items-matching-a-rule) |
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
@@ -115,12 +116,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/koushikpj/leetcode-solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [1201-ugly-number-iii](https://github.com/koushikpj/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/koushikpj/leetcode-solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [2578-split-with-minimum-sum](https://github.com/koushikpj/leetcode-solutions/tree/master/2578-split-with-minimum-sum) |
 | [3360-stone-removal-game](https://github.com/koushikpj/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/koushikpj/leetcode-solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1929-concatenation-of-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/koushikpj/leetcode-solutions/tree/master/3360-stone-removal-game) |
