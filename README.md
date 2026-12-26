@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2682-find-the-losers-of-the-circular-game](https://github.com/koushikpj/leetcode-solutions/tree/master/2682-find-the-losers-of-the-circular-game) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/koushikpj/leetcode-solutions/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/koushikpj/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/koushikpj/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/koushikpj/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2682-find-the-losers-of-the-circular-game](https://github.com/koushikpj/leetcode-solutions/tree/master/2682-find-the-losers-of-the-circular-game) |
 | [3360-stone-removal-game](https://github.com/koushikpj/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/koushikpj/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/koushikpj/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
@@ -357,4 +359,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 <!---LeetCode Topics End-->
