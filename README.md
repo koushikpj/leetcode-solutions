@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/koushikpj/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0560-subarray-sum-equals-k](https://github.com/koushikpj/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/koushikpj/leetcode-solutions/tree/master/0704-binary-search) |
+| [0821-shortest-distance-to-a-character](https://github.com/koushikpj/leetcode-solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0918-maximum-sum-circular-subarray](https://github.com/koushikpj/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/koushikpj/leetcode-solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/koushikpj/leetcode-solutions/tree/master/0165-compare-version-numbers) |
 | [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/koushikpj/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0821-shortest-distance-to-a-character](https://github.com/koushikpj/leetcode-solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1773-count-items-matching-a-rule](https://github.com/koushikpj/leetcode-solutions/tree/master/1773-count-items-matching-a-rule) |
 | [1844-replace-all-digits-with-characters](https://github.com/koushikpj/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0165-compare-version-numbers](https://github.com/koushikpj/leetcode-solutions/tree/master/0165-compare-version-numbers) |
+| [0821-shortest-distance-to-a-character](https://github.com/koushikpj/leetcode-solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/koushikpj/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
