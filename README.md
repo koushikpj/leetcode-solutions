@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/koushikpj/leetcode-solutions/tree/master/0704-binary-search) |
 | [0821-shortest-distance-to-a-character](https://github.com/koushikpj/leetcode-solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0918-maximum-sum-circular-subarray](https://github.com/koushikpj/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [1146-snapshot-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1146-snapshot-array) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/koushikpj/leetcode-solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/koushikpj/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/koushikpj/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1146-snapshot-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1146-snapshot-array) |
 | [1202-smallest-string-with-swaps](https://github.com/koushikpj/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2262-total-appeal-of-a-string](https://github.com/koushikpj/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/koushikpj/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/koushikpj/leetcode-solutions/tree/master/0704-binary-search) |
+| [1146-snapshot-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1146-snapshot-array) |
 | [1201-ugly-number-iii](https://github.com/koushikpj/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/koushikpj/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/koushikpj/leetcode-solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
+| [1146-snapshot-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1146-snapshot-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/koushikpj/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## String
 |  |
@@ -373,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+## Persistent Data Structure
+|  |
+| ------- |
+| [1146-snapshot-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1146-snapshot-array) |
 <!---LeetCode Topics End-->
