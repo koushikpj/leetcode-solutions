@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/koushikpj/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/koushikpj/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [3978-unique-middle-element](https://github.com/koushikpj/leetcode-solutions/tree/master/3978-unique-middle-element) |
 | [4024-nearest-available-drone](https://github.com/koushikpj/leetcode-solutions/tree/master/4024-nearest-available-drone) |
 ## Hash Table
 |  |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/koushikpj/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/koushikpj/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/koushikpj/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3978-unique-middle-element](https://github.com/koushikpj/leetcode-solutions/tree/master/3978-unique-middle-element) |
 ## Combinatorics
 |  |
 | ------- |
