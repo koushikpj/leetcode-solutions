@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3497-analyze-subscription-conversion](https://github.com/koushikpj/leetcode-solutions/tree/master/3497-analyze-subscription-conversion) |
 | [3564-seasonal-sales-analysis](https://github.com/koushikpj/leetcode-solutions/tree/master/3564-seasonal-sales-analysis) |
 | [3570-find-books-with-no-available-copies](https://github.com/koushikpj/leetcode-solutions/tree/master/3570-find-books-with-no-available-copies) |
+| [3601-find-drivers-with-improved-fuel-efficiency](https://github.com/koushikpj/leetcode-solutions/tree/master/3601-find-drivers-with-improved-fuel-efficiency) |
 ## Array
 |  |
 | ------- |
