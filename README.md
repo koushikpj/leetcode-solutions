@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/koushikpj/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/koushikpj/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/koushikpj/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/koushikpj/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/koushikpj/leetcode-solutions/tree/master/0704-binary-search) |
 | [1146-snapshot-array](https://github.com/koushikpj/leetcode-solutions/tree/master/1146-snapshot-array) |
 | [1201-ugly-number-iii](https://github.com/koushikpj/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -418,4 +419,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/koushikpj/leetcode-solutions/tree/master/0146-lru-cache) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/koushikpj/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
