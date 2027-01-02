@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2682-find-the-losers-of-the-circular-game](https://github.com/koushikpj/leetcode-solutions/tree/master/2682-find-the-losers-of-the-circular-game) |
 | [2788-split-strings-by-separator](https://github.com/koushikpj/leetcode-solutions/tree/master/2788-split-strings-by-separator) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/koushikpj/leetcode-solutions/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2942-find-words-containing-character](https://github.com/koushikpj/leetcode-solutions/tree/master/2942-find-words-containing-character) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/koushikpj/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/koushikpj/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/koushikpj/leetcode-solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/koushikpj/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/koushikpj/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2788-split-strings-by-separator](https://github.com/koushikpj/leetcode-solutions/tree/master/2788-split-strings-by-separator) |
+| [2942-find-words-containing-character](https://github.com/koushikpj/leetcode-solutions/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/koushikpj/leetcode-solutions/tree/master/3110-score-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/koushikpj/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/koushikpj/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
